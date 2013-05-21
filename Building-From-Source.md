@@ -1,5 +1,9 @@
 # Building From Source
 
+**This is for 2.3.1. For the newer versions see the Readme.md file**
+
+Please don't delete this. Some of us still use 2.3.1.
+
 ## Introduction
 
 Spring Web Flow is built using a combination of Ant and Ivy. We plan to port the build system to [Gradle](http://gradle.org/) in the near future. For the time being use the instructions on this page.
