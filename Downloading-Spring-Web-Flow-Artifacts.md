@@ -6,13 +6,11 @@ Spring Web Flow consists of the following artifacts:
 
 1. `spring-webflow` - the core Spring Web Flow engine
 
-2. `spring-binding` - data binding and mapping mechanisms
+1. `spring-binding` - data binding and mapping mechanisms
 
-3. `spring-js` - a facility for optimized serving of resources and for working with Ajax requests
+1. `spring-js-resources` - a small JavaScript framework including the Dojo Toolkit
 
-4. `spring-js-resources` - a small JavaScript framework including the Dojo Toolkit
-
-5. `spring-faces` - the Spring Web Flow programming model for JSF
+1. `spring-faces` - the Spring Web Flow programming model for JSF
 
 Spring MVC applications should include the `spring-webflow` artifact, which in turn depends on `spring-binding` and `spring-js`. If using Maven or Ivy the latter are automatically added as transitive dependencies.
 
@@ -29,20 +27,20 @@ Final releases of Spring Web Flow are published to Maven Central. Simply add one
 <dependency>
     <groupId>org.springframework.webflow</groupId>
     <artifactId>spring-webflow</artifactId>
-    <version>2.3.0.RELEASE</version>
+    <version>2.5.1.RELEASE</version>
 </dependency>
 ````
 ```` xml
 <dependency>
     <groupId>org.springframework.webflow</groupId>
     <artifactId>spring-faces</artifactId>
-    <version>2.3.0.RELEASE</version>
+    <version>2.5.1.RELEASE</version>
 </dependency>
 ````
 
-## Snapshot, Milestone, and RC (SpringSource Repository)
+## Snapshot, Milestone, and RC (Spring Repository)
 
-Snapshot, Milestone, and Release Candidate (RC) versions are published to the SpringSource repository only, while final releases are published to both Maven central and to the SpringSource repository.
+Snapshot, Milestone, and Release Candidate (RC) versions are published to the Spring repository only, while final releases are published to both Maven central and to the Spring repository.
 
 ### Snapshot Versions
 
@@ -52,9 +50,9 @@ For the latest snapshots in a specific version branch, use the following configu
 <repositories>
     ...
     <repository>
-        <id>repository.springsource.snapshot</id>
-        <name>SpringSource Snapshot Repository</name>
-        <url>http://repo.springsource.org/snapshot</url>
+        <id>spring.snapshots</id>
+        <name>Spring Snapshot Repository</name>
+        <url>http://repo.spring.io/snapshot</url>
     </repository>
 </repositories>
 
@@ -63,7 +61,7 @@ For the latest snapshots in a specific version branch, use the following configu
     <dependency>
         <groupId>org.springframework.webflow</groupId>
         <artifactId>spring-webflow</artifactId>
-        <version>2.3.0.BUILD-SNAPSHOT</version>
+        <version>3.0.0-SNAPSHOT</version>
     </dependency>
 <dependencies>
 ````
@@ -76,9 +74,9 @@ For milestone and RC versions, use the following (substitute `<artifactId>` and 
 <repositories>
     ...
     <repository>
-        <id>repository.springsource.milestone</id>
-        <name>SpringSource Milestone Repository</name>
-        <url>http://repo.springsource.org/milestone</url>
+        <id>spring.milestone</id>
+        <name>Spring Milestone Repository</name>
+        <url>http://repo.spring.io/milestone</url>
     </repository>
 </repositories>
 
@@ -87,11 +85,7 @@ For milestone and RC versions, use the following (substitute `<artifactId>` and 
     <dependency>
         <groupId>org.springframework.webflow</groupId>
         <artifactId>spring-webflow</artifactId>
-        <version>2.3.0.BUILD-SNAPSHOT</version>
+        <version>3.0.0-M1</version>
     </dependency>
 <dependencies>
 ````
-
-# Manually Downloading
-
-If you are not using Maven, you can download the Spring Web Flow distribution from the SpringSource [community download page](http://www.springsource.com/download/community?project=Spring%20Web%20Flow). The distribution contains all source and binary jar files, as well as Javadoc, reference documentation, and samples, but not external dependencies! 
